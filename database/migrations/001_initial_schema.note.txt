@@ -1,0 +1,14 @@
+The initial schema is delivered as a single importable file:
+
+    database/lms_database.sql   — CREATE DATABASE + all tables (FKs, indexes)
+    database/seeders.sql        — roles, permissions, admin/demo accounts,
+                                  faculties, departments, programs, sessions,
+                                  semesters, courses, enrollments, grade scales,
+                                  classrooms, timetable, settings, welcome post
+
+For upgrades, add new numbered migration files here, e.g.:
+
+    002_add_column.sql
+    003_new_module.sql
+
+Apply order: lms_database.sql -> seeders.sql -> migrations in numeric order.
